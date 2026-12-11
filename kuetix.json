@@ -1,0 +1,9 @@
+{
+  "name": "kuetix/kahadb",
+  "type": "package",
+  "description": "Kuetix engine package: an embedded, crash-safe storage engine modelled on ActiveMQ's KahaDB (journal + index + checkpoint + GC) exposing key/value, list, set and sorted-set transitions - no external server",
+  "version": "0.1.0",
+  "engine": "v1.2.0",
+  "publisher": "",
+  "keywords": ["kuetix", "kuetix/kahadb", "storage", "journal", "queue", "package", "module"]
+}

@@ -1,0 +1,2148 @@
+{
+  "kahadb/cluster": {
+    "info": {
+      "go_module": "github.com/kuetix/std-kahadb",
+      "namespace": "kahadb",
+      "class": "cluster",
+      "label": "Cluster Module",
+      "description": "Handles cluster operations for kahadb service"
+    },
+    "methods": [
+      {
+        "value": "AddNode",
+        "label": "AddNode(id string, address string) (out0 domain.FlowStepResult)",
+        "names": "AddNode(id, address) out0",
+        "types": "AddNode(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/cluster.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "cluster",
+          "name": "AddNode",
+          "receiver_type": "*clusterTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "id",
+            "address"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "Info",
+        "label": "Info() (r domain.FlowStepResult)",
+        "names": "Info() r",
+        "types": "Info() domain.FlowStepResult",
+        "description": "Function with 0 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/cluster.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "cluster",
+          "name": "Info",
+          "receiver_type": "*clusterTransitions",
+          "num_in": 0,
+          "num_out": 1,
+          "arg_types": null,
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": null,
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Info",
+        "label": "Info() (r domain.FlowStepResult)",
+        "names": "Info() r",
+        "types": "Info() domain.FlowStepResult",
+        "description": "Function with 0 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/cluster.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "cluster",
+          "name": "Info",
+          "receiver_type": "*clusterTransitions",
+          "num_in": 0,
+          "num_out": 1,
+          "arg_types": null,
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": null,
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "AddNode",
+        "label": "AddNode(id string, address string) (out0 domain.FlowStepResult)",
+        "names": "AddNode(id, address) out0",
+        "types": "AddNode(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/cluster.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "cluster",
+          "name": "AddNode",
+          "receiver_type": "*clusterTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "id",
+            "address"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "PromoteNode",
+        "label": "PromoteNode(id string) (out0 domain.FlowStepResult)",
+        "names": "PromoteNode(id) out0",
+        "types": "PromoteNode(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/cluster.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "cluster",
+          "name": "PromoteNode",
+          "receiver_type": "*clusterTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "id"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "RemoveNode",
+        "label": "RemoveNode(id string) (out0 domain.FlowStepResult)",
+        "names": "RemoveNode(id) out0",
+        "types": "RemoveNode(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/cluster.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "cluster",
+          "name": "RemoveNode",
+          "receiver_type": "*clusterTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "id"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "TransferLeadership",
+        "label": "TransferLeadership() (out0 domain.FlowStepResult)",
+        "names": "TransferLeadership() out0",
+        "types": "TransferLeadership() domain.FlowStepResult",
+        "description": "Function with 0 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/cluster.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "cluster",
+          "name": "TransferLeadership",
+          "receiver_type": "*clusterTransitions",
+          "num_in": 0,
+          "num_out": 1,
+          "arg_types": null,
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": null,
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "PromoteNode",
+        "label": "PromoteNode(id string) (out0 domain.FlowStepResult)",
+        "names": "PromoteNode(id) out0",
+        "types": "PromoteNode(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/cluster.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "cluster",
+          "name": "PromoteNode",
+          "receiver_type": "*clusterTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "id"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "RemoveNode",
+        "label": "RemoveNode(id string) (out0 domain.FlowStepResult)",
+        "names": "RemoveNode(id) out0",
+        "types": "RemoveNode(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/cluster.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "cluster",
+          "name": "RemoveNode",
+          "receiver_type": "*clusterTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "id"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "TransferLeadership",
+        "label": "TransferLeadership() (out0 domain.FlowStepResult)",
+        "names": "TransferLeadership() out0",
+        "types": "TransferLeadership() domain.FlowStepResult",
+        "description": "Function with 0 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/cluster.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "cluster",
+          "name": "TransferLeadership",
+          "receiver_type": "*clusterTransitions",
+          "num_in": 0,
+          "num_out": 1,
+          "arg_types": null,
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": null,
+          "return_names": [
+            "out0"
+          ]
+        }
+      }
+    ]
+  },
+  "kahadb/db": {
+    "info": {
+      "go_module": "github.com/kuetix/std-kahadb",
+      "namespace": "kahadb",
+      "class": "db",
+      "label": "Db Module",
+      "description": "Handles db operations for kahadb service"
+    },
+    "methods": [
+      {
+        "value": "Checkpoint",
+        "label": "Checkpoint() (out0 domain.FlowStepResult)",
+        "names": "Checkpoint() out0",
+        "types": "Checkpoint() domain.FlowStepResult",
+        "description": "Function with 0 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/db.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "db",
+          "name": "Checkpoint",
+          "receiver_type": "*dbTransitions",
+          "num_in": 0,
+          "num_out": 1,
+          "arg_types": null,
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": null,
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "Stats",
+        "label": "Stats() (out0 domain.FlowStepResult)",
+        "names": "Stats() out0",
+        "types": "Stats() domain.FlowStepResult",
+        "description": "Function with 0 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/db.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "db",
+          "name": "Stats",
+          "receiver_type": "*dbTransitions",
+          "num_in": 0,
+          "num_out": 1,
+          "arg_types": null,
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": null,
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "Checkpoint",
+        "label": "Checkpoint() (out0 domain.FlowStepResult)",
+        "names": "Checkpoint() out0",
+        "types": "Checkpoint() domain.FlowStepResult",
+        "description": "Function with 0 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/db.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "db",
+          "name": "Checkpoint",
+          "receiver_type": "*dbTransitions",
+          "num_in": 0,
+          "num_out": 1,
+          "arg_types": null,
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": null,
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "PurgeExpired",
+        "label": "PurgeExpired() (out0 domain.FlowStepResult)",
+        "names": "PurgeExpired() out0",
+        "types": "PurgeExpired() domain.FlowStepResult",
+        "description": "Function with 0 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/db.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "db",
+          "name": "PurgeExpired",
+          "receiver_type": "*dbTransitions",
+          "num_in": 0,
+          "num_out": 1,
+          "arg_types": null,
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": null,
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "PurgeExpired",
+        "label": "PurgeExpired() (out0 domain.FlowStepResult)",
+        "names": "PurgeExpired() out0",
+        "types": "PurgeExpired() domain.FlowStepResult",
+        "description": "Function with 0 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/db.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "db",
+          "name": "PurgeExpired",
+          "receiver_type": "*dbTransitions",
+          "num_in": 0,
+          "num_out": 1,
+          "arg_types": null,
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": null,
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "Stats",
+        "label": "Stats() (out0 domain.FlowStepResult)",
+        "names": "Stats() out0",
+        "types": "Stats() domain.FlowStepResult",
+        "description": "Function with 0 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/db.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "db",
+          "name": "Stats",
+          "receiver_type": "*dbTransitions",
+          "num_in": 0,
+          "num_out": 1,
+          "arg_types": null,
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": null,
+          "return_names": [
+            "out0"
+          ]
+        }
+      }
+    ]
+  },
+  "kahadb/kv": {
+    "info": {
+      "go_module": "github.com/kuetix/std-kahadb",
+      "namespace": "kahadb",
+      "class": "kv",
+      "label": "Kv Module",
+      "description": "Handles kv operations for kahadb service"
+    },
+    "methods": [
+      {
+        "value": "Decr",
+        "label": "Decr(key string) (out0 domain.FlowStepResult)",
+        "names": "Decr(key) out0",
+        "types": "Decr(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/kv.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "kv",
+          "name": "Decr",
+          "receiver_type": "*kvTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "Del",
+        "label": "Del(key string) (out0 domain.FlowStepResult)",
+        "names": "Del(key) out0",
+        "types": "Del(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/kv.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "kv",
+          "name": "Del",
+          "receiver_type": "*kvTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "Exists",
+        "label": "Exists(key string) (out0 domain.FlowStepResult)",
+        "names": "Exists(key) out0",
+        "types": "Exists(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/kv.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "kv",
+          "name": "Exists",
+          "receiver_type": "*kvTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "Expire",
+        "label": "Expire(key string, ttlSeconds int) (out0 domain.FlowStepResult)",
+        "names": "Expire(key, ttlSeconds) out0",
+        "types": "Expire(string, int) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/kv.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "kv",
+          "name": "Expire",
+          "receiver_type": "*kvTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "int"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key",
+            "ttlSeconds"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "Get",
+        "label": "Get(key string) (out0 domain.FlowStepResult)",
+        "names": "Get(key) out0",
+        "types": "Get(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/kv.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "kv",
+          "name": "Get",
+          "receiver_type": "*kvTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "Incr",
+        "label": "Incr(key string) (out0 domain.FlowStepResult)",
+        "names": "Incr(key) out0",
+        "types": "Incr(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/kv.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "kv",
+          "name": "Incr",
+          "receiver_type": "*kvTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "IncrBy",
+        "label": "IncrBy(key string, delta int) (out0 domain.FlowStepResult)",
+        "names": "IncrBy(key, delta) out0",
+        "types": "IncrBy(string, int) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/kv.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "kv",
+          "name": "IncrBy",
+          "receiver_type": "*kvTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "int"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key",
+            "delta"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "Set",
+        "label": "Set(key string, value string, ttlSeconds int) (out0 domain.FlowStepResult)",
+        "names": "Set(key, value, ttlSeconds) out0",
+        "types": "Set(string, string, int) domain.FlowStepResult",
+        "description": "Function with 3 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/kv.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "kv",
+          "name": "Set",
+          "receiver_type": "*kvTransitions",
+          "num_in": 3,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string",
+            "int"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key",
+            "value",
+            "ttlSeconds"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "SetVolatile",
+        "label": "SetVolatile(key string, value string, ttlSeconds int) (out0 domain.FlowStepResult)",
+        "names": "SetVolatile(key, value, ttlSeconds) out0",
+        "types": "SetVolatile(string, string, int) domain.FlowStepResult",
+        "description": "Function with 3 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/kv.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "kv",
+          "name": "SetVolatile",
+          "receiver_type": "*kvTransitions",
+          "num_in": 3,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string",
+            "int"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key",
+            "value",
+            "ttlSeconds"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "Get",
+        "label": "Get(key string) (out0 domain.FlowStepResult)",
+        "names": "Get(key) out0",
+        "types": "Get(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/kv.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "kv",
+          "name": "Get",
+          "receiver_type": "*kvTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "Exists",
+        "label": "Exists(key string) (out0 domain.FlowStepResult)",
+        "names": "Exists(key) out0",
+        "types": "Exists(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/kv.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "kv",
+          "name": "Exists",
+          "receiver_type": "*kvTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "Del",
+        "label": "Del(key string) (out0 domain.FlowStepResult)",
+        "names": "Del(key) out0",
+        "types": "Del(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/kv.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "kv",
+          "name": "Del",
+          "receiver_type": "*kvTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "Expire",
+        "label": "Expire(key string, ttlSeconds int) (out0 domain.FlowStepResult)",
+        "names": "Expire(key, ttlSeconds) out0",
+        "types": "Expire(string, int) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/kv.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "kv",
+          "name": "Expire",
+          "receiver_type": "*kvTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "int"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key",
+            "ttlSeconds"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "TTL",
+        "label": "TTL(key string) (out0 domain.FlowStepResult)",
+        "names": "TTL(key) out0",
+        "types": "TTL(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/kv.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "kv",
+          "name": "TTL",
+          "receiver_type": "*kvTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "Incr",
+        "label": "Incr(key string) (out0 domain.FlowStepResult)",
+        "names": "Incr(key) out0",
+        "types": "Incr(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/kv.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "kv",
+          "name": "Incr",
+          "receiver_type": "*kvTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "Decr",
+        "label": "Decr(key string) (out0 domain.FlowStepResult)",
+        "names": "Decr(key) out0",
+        "types": "Decr(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/kv.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "kv",
+          "name": "Decr",
+          "receiver_type": "*kvTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "IncrBy",
+        "label": "IncrBy(key string, delta int) (out0 domain.FlowStepResult)",
+        "names": "IncrBy(key, delta) out0",
+        "types": "IncrBy(string, int) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/kv.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "kv",
+          "name": "IncrBy",
+          "receiver_type": "*kvTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "int"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key",
+            "delta"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "Set",
+        "label": "Set(key string, value string, ttlSeconds int) (out0 domain.FlowStepResult)",
+        "names": "Set(key, value, ttlSeconds) out0",
+        "types": "Set(string, string, int) domain.FlowStepResult",
+        "description": "Function with 3 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/kv.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "kv",
+          "name": "Set",
+          "receiver_type": "*kvTransitions",
+          "num_in": 3,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string",
+            "int"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key",
+            "value",
+            "ttlSeconds"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "SetVolatile",
+        "label": "SetVolatile(key string, value string, ttlSeconds int) (out0 domain.FlowStepResult)",
+        "names": "SetVolatile(key, value, ttlSeconds) out0",
+        "types": "SetVolatile(string, string, int) domain.FlowStepResult",
+        "description": "Function with 3 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/kv.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "kv",
+          "name": "SetVolatile",
+          "receiver_type": "*kvTransitions",
+          "num_in": 3,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string",
+            "int"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key",
+            "value",
+            "ttlSeconds"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "TTL",
+        "label": "TTL(key string) (out0 domain.FlowStepResult)",
+        "names": "TTL(key) out0",
+        "types": "TTL(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/kv.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "kv",
+          "name": "TTL",
+          "receiver_type": "*kvTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      }
+    ]
+  },
+  "kahadb/list": {
+    "info": {
+      "go_module": "github.com/kuetix/std-kahadb",
+      "namespace": "kahadb",
+      "class": "list",
+      "label": "List Module",
+      "description": "Handles list operations for kahadb service"
+    },
+    "methods": [
+      {
+        "value": "LLen",
+        "label": "LLen(key string) (out0 domain.FlowStepResult)",
+        "names": "LLen(key) out0",
+        "types": "LLen(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/list.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "list",
+          "name": "LLen",
+          "receiver_type": "*listTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "LPop",
+        "label": "LPop(key string) (out0 domain.FlowStepResult)",
+        "names": "LPop(key) out0",
+        "types": "LPop(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/list.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "list",
+          "name": "LPop",
+          "receiver_type": "*listTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "LPush",
+        "label": "LPush(key string, value string) (out0 domain.FlowStepResult)",
+        "names": "LPush(key, value) out0",
+        "types": "LPush(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/list.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "list",
+          "name": "LPush",
+          "receiver_type": "*listTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key",
+            "value"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "LRange",
+        "label": "LRange(key string, start int, stop int) (out0 domain.FlowStepResult)",
+        "names": "LRange(key, start, stop) out0",
+        "types": "LRange(string, int, int) domain.FlowStepResult",
+        "description": "Function with 3 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/list.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "list",
+          "name": "LRange",
+          "receiver_type": "*listTransitions",
+          "num_in": 3,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "int",
+            "int"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key",
+            "start",
+            "stop"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "LPush",
+        "label": "LPush(key string, value string) (out0 domain.FlowStepResult)",
+        "names": "LPush(key, value) out0",
+        "types": "LPush(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/list.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "list",
+          "name": "LPush",
+          "receiver_type": "*listTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key",
+            "value"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "RPush",
+        "label": "RPush(key string, value string) (out0 domain.FlowStepResult)",
+        "names": "RPush(key, value) out0",
+        "types": "RPush(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/list.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "list",
+          "name": "RPush",
+          "receiver_type": "*listTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key",
+            "value"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "RPop",
+        "label": "RPop(key string) (out0 domain.FlowStepResult)",
+        "names": "RPop(key) out0",
+        "types": "RPop(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/list.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "list",
+          "name": "RPop",
+          "receiver_type": "*listTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "LPop",
+        "label": "LPop(key string) (out0 domain.FlowStepResult)",
+        "names": "LPop(key) out0",
+        "types": "LPop(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/list.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "list",
+          "name": "LPop",
+          "receiver_type": "*listTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "LRange",
+        "label": "LRange(key string, start int, stop int) (out0 domain.FlowStepResult)",
+        "names": "LRange(key, start, stop) out0",
+        "types": "LRange(string, int, int) domain.FlowStepResult",
+        "description": "Function with 3 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/list.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "list",
+          "name": "LRange",
+          "receiver_type": "*listTransitions",
+          "num_in": 3,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "int",
+            "int"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key",
+            "start",
+            "stop"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "LLen",
+        "label": "LLen(key string) (out0 domain.FlowStepResult)",
+        "names": "LLen(key) out0",
+        "types": "LLen(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/list.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "list",
+          "name": "LLen",
+          "receiver_type": "*listTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "RPop",
+        "label": "RPop(key string) (out0 domain.FlowStepResult)",
+        "names": "RPop(key) out0",
+        "types": "RPop(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/list.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "list",
+          "name": "RPop",
+          "receiver_type": "*listTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "RPush",
+        "label": "RPush(key string, value string) (out0 domain.FlowStepResult)",
+        "names": "RPush(key, value) out0",
+        "types": "RPush(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/list.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "list",
+          "name": "RPush",
+          "receiver_type": "*listTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key",
+            "value"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      }
+    ]
+  },
+  "kahadb/set": {
+    "info": {
+      "go_module": "github.com/kuetix/std-kahadb",
+      "namespace": "kahadb",
+      "class": "set",
+      "label": "Set Module",
+      "description": "Handles set operations for kahadb service"
+    },
+    "methods": [
+      {
+        "value": "SAdd",
+        "label": "SAdd(key string, member string) (out0 domain.FlowStepResult)",
+        "names": "SAdd(key, member) out0",
+        "types": "SAdd(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/set.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "set",
+          "name": "SAdd",
+          "receiver_type": "*setTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key",
+            "member"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "SRem",
+        "label": "SRem(key string, member string) (out0 domain.FlowStepResult)",
+        "names": "SRem(key, member) out0",
+        "types": "SRem(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/set.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "set",
+          "name": "SRem",
+          "receiver_type": "*setTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key",
+            "member"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "SMembers",
+        "label": "SMembers(key string) (out0 domain.FlowStepResult)",
+        "names": "SMembers(key) out0",
+        "types": "SMembers(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/set.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "set",
+          "name": "SMembers",
+          "receiver_type": "*setTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "SCard",
+        "label": "SCard(key string) (out0 domain.FlowStepResult)",
+        "names": "SCard(key) out0",
+        "types": "SCard(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/set.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "set",
+          "name": "SCard",
+          "receiver_type": "*setTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "SIsMember",
+        "label": "SIsMember(key string, member string) (out0 domain.FlowStepResult)",
+        "names": "SIsMember(key, member) out0",
+        "types": "SIsMember(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/set.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "set",
+          "name": "SIsMember",
+          "receiver_type": "*setTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key",
+            "member"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "SAdd",
+        "label": "SAdd(key string, member string) (out0 domain.FlowStepResult)",
+        "names": "SAdd(key, member) out0",
+        "types": "SAdd(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/set.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "set",
+          "name": "SAdd",
+          "receiver_type": "*setTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key",
+            "member"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "SCard",
+        "label": "SCard(key string) (out0 domain.FlowStepResult)",
+        "names": "SCard(key) out0",
+        "types": "SCard(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/set.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "set",
+          "name": "SCard",
+          "receiver_type": "*setTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "SIsMember",
+        "label": "SIsMember(key string, member string) (out0 domain.FlowStepResult)",
+        "names": "SIsMember(key, member) out0",
+        "types": "SIsMember(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/set.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "set",
+          "name": "SIsMember",
+          "receiver_type": "*setTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key",
+            "member"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "SMembers",
+        "label": "SMembers(key string) (out0 domain.FlowStepResult)",
+        "names": "SMembers(key) out0",
+        "types": "SMembers(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/set.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "set",
+          "name": "SMembers",
+          "receiver_type": "*setTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "SRem",
+        "label": "SRem(key string, member string) (out0 domain.FlowStepResult)",
+        "names": "SRem(key, member) out0",
+        "types": "SRem(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/set.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "set",
+          "name": "SRem",
+          "receiver_type": "*setTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key",
+            "member"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      }
+    ]
+  },
+  "kahadb/zset": {
+    "info": {
+      "go_module": "github.com/kuetix/std-kahadb",
+      "namespace": "kahadb",
+      "class": "zset",
+      "label": "Zset Module",
+      "description": "Handles zset operations for kahadb service"
+    },
+    "methods": [
+      {
+        "value": "ZAdd",
+        "label": "ZAdd(key string, member string, score float64) (out0 domain.FlowStepResult)",
+        "names": "ZAdd(key, member, score) out0",
+        "types": "ZAdd(string, string, float64) domain.FlowStepResult",
+        "description": "Function with 3 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/zset.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "zset",
+          "name": "ZAdd",
+          "receiver_type": "*zsetTransitions",
+          "num_in": 3,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string",
+            "float64"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key",
+            "member",
+            "score"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "ZRem",
+        "label": "ZRem(key string, member string) (out0 domain.FlowStepResult)",
+        "names": "ZRem(key, member) out0",
+        "types": "ZRem(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/zset.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "zset",
+          "name": "ZRem",
+          "receiver_type": "*zsetTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key",
+            "member"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "ZScore",
+        "label": "ZScore(key string, member string) (out0 domain.FlowStepResult)",
+        "names": "ZScore(key, member) out0",
+        "types": "ZScore(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/zset.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "zset",
+          "name": "ZScore",
+          "receiver_type": "*zsetTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key",
+            "member"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "ZRange",
+        "label": "ZRange(key string, start int, stop int) (out0 domain.FlowStepResult)",
+        "names": "ZRange(key, start, stop) out0",
+        "types": "ZRange(string, int, int) domain.FlowStepResult",
+        "description": "Function with 3 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/zset.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "zset",
+          "name": "ZRange",
+          "receiver_type": "*zsetTransitions",
+          "num_in": 3,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "int",
+            "int"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key",
+            "start",
+            "stop"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "ZCard",
+        "label": "ZCard(key string) (out0 domain.FlowStepResult)",
+        "names": "ZCard(key) out0",
+        "types": "ZCard(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/zset.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "zset",
+          "name": "ZCard",
+          "receiver_type": "*zsetTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "ZAdd",
+        "label": "ZAdd(key string, member string, score float64) (out0 domain.FlowStepResult)",
+        "names": "ZAdd(key, member, score) out0",
+        "types": "ZAdd(string, string, float64) domain.FlowStepResult",
+        "description": "Function with 3 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/zset.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "zset",
+          "name": "ZAdd",
+          "receiver_type": "*zsetTransitions",
+          "num_in": 3,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string",
+            "float64"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key",
+            "member",
+            "score"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "ZCard",
+        "label": "ZCard(key string) (out0 domain.FlowStepResult)",
+        "names": "ZCard(key) out0",
+        "types": "ZCard(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/zset.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "zset",
+          "name": "ZCard",
+          "receiver_type": "*zsetTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "ZRange",
+        "label": "ZRange(key string, start int, stop int) (out0 domain.FlowStepResult)",
+        "names": "ZRange(key, start, stop) out0",
+        "types": "ZRange(string, int, int) domain.FlowStepResult",
+        "description": "Function with 3 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/zset.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "zset",
+          "name": "ZRange",
+          "receiver_type": "*zsetTransitions",
+          "num_in": 3,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "int",
+            "int"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key",
+            "start",
+            "stop"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "ZRem",
+        "label": "ZRem(key string, member string) (out0 domain.FlowStepResult)",
+        "names": "ZRem(key, member) out0",
+        "types": "ZRem(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/zset.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "zset",
+          "name": "ZRem",
+          "receiver_type": "*zsetTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key",
+            "member"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      },
+      {
+        "value": "ZScore",
+        "label": "ZScore(key string, member string) (out0 domain.FlowStepResult)",
+        "names": "ZScore(key, member) out0",
+        "types": "ZScore(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/std-kahadb",
+          "file_path": "modules/kahadb/transitions/zset.go",
+          "module_path": "modules",
+          "namespace": "kahadb",
+          "class": "zset",
+          "name": "ZScore",
+          "receiver_type": "*zsetTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "key",
+            "member"
+          ],
+          "return_names": [
+            "out0"
+          ]
+        }
+      }
+    ]
+  }
+}
